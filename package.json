@@ -1,0 +1,38 @@
+{
+  "name": "xhs-local-poi",
+  "version": "1.0.2",
+  "description": "小红书本地到店怎么做？面向小红书本地生活门店运营负责人的本地生活 POI 与团购到店运营教练 Skill。覆盖小红书运营中的本地生活、POI 运营、团购到店、门店笔记、到店转化、团购套餐等高频问题；",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "xhs-local-poi",
+    "plugin_name": "小红书本地生活 POI 与团购到店运营教练",
+    "skill_id": "xhs-local-poi",
+    "skill_name": "小红书本地生活 POI 与团购到店运营教练",
+    "task_label": "本地到店"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "小红书",
+    "小红书运营",
+    "种草",
+    "笔记",
+    "私域运营",
+    "xiaohongshu",
+    "rednote",
+    "xhs",
+    "本地生活",
+    "POI 运营",
+    "团购到店",
+    "门店笔记",
+    "核销率"
+  ]
+}
